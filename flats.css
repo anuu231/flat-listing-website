@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000; /* ✅ Outside = black */
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* h1 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 40px;
+} */
+ h1 {
+  text-align: left;           /* ✅ Align to left */
+  color: #f7931e;             /* ✅ Orange color */
+  margin-bottom: 40px;
+  margin-left: 20px;          /* ✅ Optional: slight spacing from left */
+  font-size: 32px;
+}
+
+.flat-card {
+  display: flex;
+  background-color: #fff;        /* ✅ Inside = white */
+  border-radius: 15px;           /* ✅ Rounded corners */
+  overflow: hidden;              /* Clip child elements inside corners */
+  margin-bottom: 30px;
+  height: 200px;                 /* ✅ Fixed height like before */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.flat-card img {
+  width: 200px;
+  height: 100%;                  /* ✅ Image touches top and bottom */
+  object-fit: cover;
+}
+
+.flat-info {
+  flex: 1;
+  padding: 20px;
+}
+
+.flat-info h2 {
+  margin-top: 0;
+  color: #222;
+}
+
+.flat-info p {
+  margin-top: 10px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #f7931e;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}

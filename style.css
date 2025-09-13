@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background-color: #ffffff;
+}
+
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;    /* Center horizontally */
+  align-items: center;        /* Vertically center full card */
+}
+
+.card {
+  width: 360px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+}
+
+/* Top section (image) */
+.card-top {
+  flex: 1 1 55%;
+}
+
+.card-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Bottom white box */
+.card-bottom {
+  flex: 1 1 45%;
+  background-color: #ffffff;
+  padding: 30px;
+  text-align: center;
+  /* border-radius: 20px; */
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  position: relative;
+}
+
+/* Heading */
+.card-bottom h1 {
+  font-size: 24px;
+  color: #d9822b;
+  margin-bottom: 10px;
+}
+
+/* Subtext */
+.card-bottom p {
+  font-size: 16px;
+  color: #6c7a89;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.card-bottom button {
+  background-color: #f18a20;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card-bottom button:hover {
+  background-color: #e3761a;
+}

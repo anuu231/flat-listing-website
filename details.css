@@ -1,0 +1,94 @@
+/* Base Reset and Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000;
+  color: white;
+}
+
+/* Container for all content */
+.flat-details-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Top Image — centered with fixed width */
+.top-image {
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.top-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  /* 👇 Removed border-radius */
+}
+
+/* Bottom black box info section */
+.bottom-info {
+  width: 90%;
+  max-width: 600px;
+  background-color: #000;
+  padding: 30px 20px;
+  /* 👇 Removed border-radius */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+/* Price style */
+.price {
+  color: #f7931e;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Location */
+.location {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.location-icon {
+  font-size: 20px;
+  margin-right: 8px;
+  color: #f7931e;
+}
+
+/* Description section */
+.desc-title {
+  color: #f7931e;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.desc-text {
+  color: #aaa;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Button row */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Orange buttons */
+.btn-orange {
+  background-color: #f7931e;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+}
